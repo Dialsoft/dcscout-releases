@@ -1,12 +1,13 @@
 {
-  "version": "1.3.0",
+  "version": "1.3.1",
   "url": "https://github.com/Dialsoft/breachscout-releases/raw/main/BreachScout.exe",
-  "sha256": "9efc17816f62fdf1c889f4930f027d9e3a47ac5249400bceefc13d9fc374e77c",
+  "sha256": "94a1dcf4e46648e511181a9fec41a384e080dee04d2dcd0792ccabed8a44c39c",
   "date": "2026-12-09",
   "notes": [
     "DC Scout is now Breach Scout - your settings, review decisions and nightly scan carry over.",
-    "Every remote-access product is a warning until you mark it Safe on that particular computer (no global approved list).",
+    "New Computer section and tab: make, model, service tag, processor, memory, drives, Windows version and install date.",
+    "Every remote-access product is a warning until you mark it Safe on that particular computer.",
     "Account status (enabled/disabled, locked, admin, stale, last logon) next to every account in findings and reports.",
-    "Fixed: LastPass / GoTo Meeting (publisher LogMeIn, Inc.) were mistaken for LogMeIn remote control. New: Remote Desktop-on finding."
+    "Fixed: LastPass / GoTo Meeting were mistaken for LogMeIn remote control."
   ]
 }
