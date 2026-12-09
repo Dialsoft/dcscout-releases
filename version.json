@@ -1,7 +1,10 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "url": "https://github.com/Dialsoft/dcscout-releases/raw/main/DCScout.exe",
-  "sha256": "8002bdf29c3efc7dcaced3d9d29eb68d482a98b81411930b9ad7d9090c7b1646",
+  "sha256": "58e3d7de9f70505955ead7aaf124195ef6376ff39373f3e746ebe5732bb17d8d",
   "date": "2026-12-09",
-  "notes": ["First release: event log compromise detection, server backdoor checks, Active Directory checks, HTML/CSV reports, command-line mode."]
+  "notes": [
+    "Programs started from Temp or Public folders are now reported as Medium instead of Critical (installers do this too).",
+    "New setting: Suspicious locations."
+  ]
 }

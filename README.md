@@ -1,6 +1,6 @@
 # DC Scout – downloads
 
-**[Download DCScout.exe](https://github.com/Dialsoft/dcscout-releases/raw/main/DCScout.exe)** (version 1.0.0)
+**[Download DCScout.exe](https://github.com/Dialsoft/dcscout-releases/raw/main/DCScout.exe)** (version 1.0.1)
 
 DC Scout checks a Windows domain controller (Server 2012 R2 or newer) for signs of compromise. It reads the event logs, the server's settings and Active Directory, then explains each finding in plain English and tells you what to do. It only reads, never changes anything, and needs no installation.
 
