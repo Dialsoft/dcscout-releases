@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/Dialsoft/dcscout-releases/raw/main/DCScout.exe",
+  "sha256": "8002bdf29c3efc7dcaced3d9d29eb68d482a98b81411930b9ad7d9090c7b1646",
+  "date": "2026-12-09",
+  "notes": ["First release: event log compromise detection, server backdoor checks, Active Directory checks, HTML/CSV reports, command-line mode."]
+}
