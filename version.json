@@ -1,12 +1,13 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0",
   "url": "https://github.com/Dialsoft/dcscout-releases/raw/main/DCScout.exe",
-  "sha256": "640d0f70760771d7fa2db10ef9cf96f918fabfe4cee6855960c425f822f10866",
+  "sha256": "aa101668970c4f98fe9731e15b2c709f2b9ec77e9d6f94a2deca83eb8a744afc",
   "date": "2026-12-09",
   "notes": [
-    "New Users tab: every domain and local account with created, last logon (exact from every DC), password set and flags such as stale or new.",
-    "Every finding now shows dates: when services, tasks, files and registry entries appeared, when admins were added to groups, and when risky settings changed.",
-    "New Timeline tab: pick a suspected breach date and everything near it is highlighted on every tab and in the report.",
-    "Reports now include users and the timeline, plus separate users and timeline CSV files."
+    "Mark findings Mitigated, False positive or Safe with a note - remembered for future scans and shown in reports.",
+    "New Remote Access tab: TeamViewer, VNC, AnyDesk, RMM agents, tunnels and leftovers; TeamViewer older than 15.84.7 (CVE-2026-125690) is Critical.",
+    "New Changes tab: what appeared or disappeared since the last scan.",
+    "Signature checks, SYSVOL password search, email alerts and a nightly scheduled scan.",
+    "Works on Windows 10 and 11 PCs too. Fewer false positives (Malwarebytes, ScreenConnect updates, drivers)."
   ]
 }
