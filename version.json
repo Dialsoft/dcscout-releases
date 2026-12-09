@@ -1,13 +1,12 @@
 {
-  "version": "1.2.0",
-  "url": "https://github.com/Dialsoft/dcscout-releases/raw/main/DCScout.exe",
-  "sha256": "aa101668970c4f98fe9731e15b2c709f2b9ec77e9d6f94a2deca83eb8a744afc",
+  "version": "1.3.0",
+  "url": "https://github.com/Dialsoft/breachscout-releases/raw/main/BreachScout.exe",
+  "sha256": "9efc17816f62fdf1c889f4930f027d9e3a47ac5249400bceefc13d9fc374e77c",
   "date": "2026-12-09",
   "notes": [
-    "Mark findings Mitigated, False positive or Safe with a note - remembered for future scans and shown in reports.",
-    "New Remote Access tab: TeamViewer, VNC, AnyDesk, RMM agents, tunnels and leftovers; TeamViewer older than 15.84.7 (CVE-2026-125690) is Critical.",
-    "New Changes tab: what appeared or disappeared since the last scan.",
-    "Signature checks, SYSVOL password search, email alerts and a nightly scheduled scan.",
-    "Works on Windows 10 and 11 PCs too. Fewer false positives (Malwarebytes, ScreenConnect updates, drivers)."
+    "DC Scout is now Breach Scout - your settings, review decisions and nightly scan carry over.",
+    "Every remote-access product is a warning until you mark it Safe on that particular computer (no global approved list).",
+    "Account status (enabled/disabled, locked, admin, stale, last logon) next to every account in findings and reports.",
+    "Fixed: LastPass / GoTo Meeting (publisher LogMeIn, Inc.) were mistaken for LogMeIn remote control. New: Remote Desktop-on finding."
   ]
 }

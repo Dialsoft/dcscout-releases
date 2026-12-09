@@ -1,11 +1,10 @@
-# DC Scout – downloads
+# DC Scout is now **Breach Scout**
 
-**[Download DCScout.exe](https://github.com/Dialsoft/dcscout-releases/raw/main/DCScout.exe)** (version 1.2.0)
+DC Scout has been renamed **Breach Scout**, because it now checks servers and Windows 10/11 PCs as well as domain controllers.
 
-DC Scout checks Windows domain controllers (Server 2012 R2 or newer), servers and Windows 10/11 PCs for signs of compromise. It reads the event logs, the server's settings and Active Directory, then explains each finding in plain English and tells you what to do. It only reads, never changes anything, and needs no installation.
+**New download page:** https://github.com/Dialsoft/breachscout-releases
 
-To use it, copy DCScout.exe to the DC, right-click it, choose **Run as administrator**, and press **Scan**. Press **Demo** to see sample results first.
-
-A full guide is on the Help tab inside the program.
+- If you already have DC Scout, its **Update now** bar installs Breach Scout. Your settings, review decisions and nightly scan carry over.
+- The old download link (DCScout.exe) in this repository now serves the current Breach Scout as well.
 
 © 2026 Dialsoft LLC
