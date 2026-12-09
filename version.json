@@ -1,10 +1,12 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "url": "https://github.com/Dialsoft/dcscout-releases/raw/main/DCScout.exe",
-  "sha256": "58e3d7de9f70505955ead7aaf124195ef6376ff39373f3e746ebe5732bb17d8d",
+  "sha256": "640d0f70760771d7fa2db10ef9cf96f918fabfe4cee6855960c425f822f10866",
   "date": "2026-12-09",
   "notes": [
-    "Programs started from Temp or Public folders are now reported as Medium instead of Critical (installers do this too).",
-    "New setting: Suspicious locations."
+    "New Users tab: every domain and local account with created, last logon (exact from every DC), password set and flags such as stale or new.",
+    "Every finding now shows dates: when services, tasks, files and registry entries appeared, when admins were added to groups, and when risky settings changed.",
+    "New Timeline tab: pick a suspected breach date and everything near it is highlighted on every tab and in the report.",
+    "Reports now include users and the timeline, plus separate users and timeline CSV files."
   ]
 }
