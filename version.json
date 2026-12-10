@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "url": "https://github.com/Dialsoft/breachscout-releases/raw/main/BreachScout.exe",
-  "sha256": "0f31c6a9e2058a09537ee65a58bd73b4010bc69fe098a29cf8a0de402f3ed5e2",
-  "notes": "Fixes Windows Defender quarantining Breach Scout as HackTool:Win32/Mimikatz.PTHA (the attack-tool words it searches for are now stored scrambled inside the program). Reports can be saved as PDF (Settings > Report format)."
+  "sha256": "72daa226a10a279eaadc4829371ac5a590ec8f164698ea5b70c0fe900b20b315",
+  "notes": "The window now fits Windows display scaling (125%, 150% ...): nothing clipped or overlapping, readable detail panes. Defender false positive fixed in 1.4.1. Reports can be saved as PDF."
 }
