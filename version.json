@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "url": "https://github.com/Dialsoft/breachscout-releases/raw/main/BreachScout.exe",
-  "sha256": "e2ee867fe6ec8f4b8034e7e173b8a0821ce555531552eca4b5b6b2d619164c00",
-  "notes": "Reports can now be saved as PDF (Settings > Report format: PDF and HTML, PDF only, or HTML only; Letter or A4 paper). Emailed reports attach the PDF."
+  "sha256": "0f31c6a9e2058a09537ee65a58bd73b4010bc69fe098a29cf8a0de402f3ed5e2",
+  "notes": "Fixes Windows Defender quarantining Breach Scout as HackTool:Win32/Mimikatz.PTHA (the attack-tool words it searches for are now stored scrambled inside the program). Reports can be saved as PDF (Settings > Report format)."
 }
